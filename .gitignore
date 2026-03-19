@@ -1,24 +1,36 @@
-# Logs
-logs
+# dependencies
+
+node_modules/
+
+# env files
+
+.env
+.env.*
+!.env.example
+
+# build output
+
+dist/
+
+# logs
+
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# OS
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+
+# IDE
+
+.vscode/
+.idea/
+
+VITE_*
+
+VITE_API_URL=http://localhost:8000/api/v1
+# tanstack cache
+
+.tanstack
